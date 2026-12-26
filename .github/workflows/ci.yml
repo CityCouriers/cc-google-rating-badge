@@ -20,7 +20,7 @@ permissions:
 
 env:
   # Wersja PHP dla narzędzi (PHPCS, PHPStan, budowa zipa). Kod wtyczki działa od PHP 7.4 (job lint, phpcompat).
-  # Akcja shivammathur/setup-php (spoza actions/*) jest przypięta do SHA commitu tagu 2.40.0.
+  # Akcja shivammathur/setup-php (spoza actions/*) jest przypięta do SHA commitu tagu 2.41.0.
   TOOLS_PHP: "8.3"
 
 jobs:
